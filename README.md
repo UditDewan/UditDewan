@@ -10,5 +10,5 @@
 ![](https://github-profile-trophy.vercel.app/?username=uditdewan&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ### 🔝 Top Contributed Repo
-![](![Repos contributed to by uditdewan](https://github-contrib-stats.vercel.app/uditdewan/contributed.svg)
+[Repos contributed to by uditdewan](https://github-contrib-stats.vercel.app/uditdewan/contributed.svg)
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
